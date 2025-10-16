@@ -1,0 +1,13 @@
+Dockerfile
+.dockerignore
+node_modules
+.next
+.git
+.env
+README.md
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+test
+*.log
+local-*
